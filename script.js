@@ -56,7 +56,7 @@ function startRain(chosenIndex) {
     });
 
 
-    const numDrops = 30; // количество амнямов
+    const numDrops = 7; // количество амнямов
     let landedCount = 0;
 
     const amnyamHeight = 100; // высота амняма
